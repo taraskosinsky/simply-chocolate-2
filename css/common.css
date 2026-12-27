@@ -1,0 +1,31 @@
+/* файл відповідає за глобальні та базові стилі */
+/* назву шрифта можна писати без лапок */
+body {
+  font-family: Montserrat, sans-serif;
+  font-size: 14px;
+  line-height: 1.29;
+  letter-spacing: -0.02em;
+  color: #111;
+  background-color: #fafafa;
+}
+
+/* скидаємо маркери для списків */
+ol,
+ul {
+  list-style-type: none;
+}
+
+/* скидаємо підкреслення для посилань, успадковуємо колір */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+/* додати курсору руку при наведенні на кнопку */
+button {
+  cursor: pointer;
+}
+
+/* перевизначаємо фонт-стайл з італік (визначено браузером) на нормал */
+address {
+  font-style: normal;
+}
