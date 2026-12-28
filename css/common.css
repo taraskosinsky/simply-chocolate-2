@@ -1,5 +1,7 @@
 /* файл відповідає за глобальні та базові стилі */
 /* назву шрифта можна писати без лапок */
+
+/* Global styles */
 body {
   font-family: Montserrat, sans-serif;
   font-size: 14px;
@@ -28,4 +30,72 @@ button {
 /* перевизначаємо фонт-стайл з італік (визначено браузером) на нормал */
 address {
   font-style: normal;
+}
+
+/* Base styles */
+.section {
+}
+.section-title {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.17;
+  letter-spacing: -0.03em;
+  text-align: center;
+  text-transform: uppercase;
+}
+.accent {
+  color: #fd9222;
+}
+
+.logo {
+  font-weight: 700;
+  font-style: italic;
+  font-size: 18px;
+  line-height: 1.11;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+.logo-icon {
+}
+.socials {
+}
+.socials-item {
+}
+.socials-link {
+}
+.socials-icon {
+}
+
+/* Button */
+.btn {
+  font-weight: 600;
+
+  background-color: transparent;
+  border: none;
+}
+.btn-filled {
+  color: #fff;
+  background-color: #fd9222;
+}
+.btn-filled:hover,
+.btn-filled:focus {
+  color: #fd9222;
+  background-color: rgba(253, 146, 34, 0.1);
+}
+.btn-outlined {
+}
+.primary {
+  color: #fff;
+}
+.primary:hover,
+.primary:focus {
+  color: #fd9222;
+}
+.secondary {
+  color: #111;
+}
+.secondary:hover,
+.secondary:focus {
+  color: #fff;
+  background-color: #fd9222;
 }
